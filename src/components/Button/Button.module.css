@@ -1,0 +1,57 @@
+.primary_btn {
+  padding: 18px 10px;
+  background-color: black;
+  color: white;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 220px;
+  font-size: 16px;
+  justify-content: center;
+  cursor: pointer;
+  border: none;
+}
+
+.outline_btn {
+  padding: 18px 10px;
+  border: 1px solid black;
+  color: black;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 220px;
+  font-size: 16px;
+  justify-content: center;
+  background-color: white;
+  width: 100%;
+  cursor: pointer;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .primary_btn,
+  .outline_btn {
+    min-width: 180px;
+    font-size: 14px;
+    padding: 16px 8px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .primary_btn,
+  .outline_btn {
+    min-width: 100%;
+    width: 100%;
+    font-size: 13px;
+    padding: 14px 8px;
+    gap: 6px;
+  }
+  
+  .primary_btn svg,
+  .outline_btn svg {
+    font-size: 20px;
+  }
+}
